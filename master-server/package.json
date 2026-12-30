@@ -1,0 +1,28 @@
+{
+  "name": "contest-master-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Central Server, Local DNS Logger, SQLite storage, and WebSocket gateway for LAN Coding Contest Monitor",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node tests/phase1-smoke.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "dns-packet": "^5.6.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "ws": "^8.18.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "postject": "^1.0.0-alpha.6",
+    "rcedit": "^5.0.2",
+    "socket.io-client": "^4.8.1"
+  }
+}

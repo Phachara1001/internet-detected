@@ -1,0 +1,17 @@
+{
+  "name": "lan-coding-contest-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LAN Coding Contest Monitor monorepo (master-server, master-ui, agent)",
+  "scripts": {
+    "start:master": "npm --prefix master-server start",
+    "dev:master": "npm --prefix master-server run dev",
+    "test:master": "npm --prefix master-server test",
+    "dev:ui": "npm --prefix master-ui run dev",
+    "build:ui": "npm --prefix master-ui run build",
+    "preview:ui": "npm --prefix master-ui run preview",
+    "build:master": "node scripts/build-master.js",
+    "build:agent": "powershell -ExecutionPolicy Bypass -File scripts/build-agent.ps1",
+    "build:all": "powershell -ExecutionPolicy Bypass -File scripts/build-all.ps1"
+  }
+}
